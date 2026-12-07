@@ -2,7 +2,7 @@
   "name": "tflite_runtime_nightly",
   "package": "tflite-runtime-nightly",
   "version": "1.0.0",
-  "title": "مكتبة tflite_runtime_nightly — مكتبة tflite_runtime للغة APL للغة APL",
+  "title": "مكتبة tflite_runtime_nightly للغة APL",
   "description": "مكتبة tflite_runtime للغة APL. كلمات عربية للغة APL تلف حزمة tflite_runtime.",
   "entry": "tflite_runtime_nightly_funcs.py",
   "license": "PSF-2.0",
