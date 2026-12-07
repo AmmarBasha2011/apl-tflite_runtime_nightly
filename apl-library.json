@@ -1,0 +1,20 @@
+{
+  "name": "tflite_runtime_nightly",
+  "package": "tflite-runtime-nightly",
+  "version": "1.0.0",
+  "title": "مكتبة tflite_runtime_nightly — مكتبة tflite_runtime للغة APL للغة APL",
+  "description": "مكتبة tflite_runtime للغة APL. كلمات عربية للغة APL تلف حزمة tflite_runtime.",
+  "entry": "tflite_runtime_nightly_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tflite-runtime-nightly"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tflite_runtime_nightly"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tflite_runtime_nightly"
+}
